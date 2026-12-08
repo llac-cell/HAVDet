@@ -2,9 +2,9 @@
 
 ## Overview
 
-HAVDet is a flight-state-guided adaptive object detection method for unmanned aerial vehicles (UAVs). By incorporating flight height and viewing angle into the detection framework, HAVDet addresses variations in object scale, feature representation, and localization accuracy under different aerial observation conditions.
+HAVDet is an adaptive UAV object detection method guided by flight height and viewing angle. By incorporating flight-state information into the detection framework, HAVDet enables adaptive feature representation, object scale perception, and localization regression under varying aerial observation conditions, thereby improving object detection performance across diverse flight states.
 
-This repository provides the experimental dataset resources for HAVDet to facilitate transparent and reproducible research.
+This repository currently provides the dataset resources used in the experiments of HAVDet to enhance research transparency and reproducibility. Following the formal publication of the paper, we will further update this repository and make additional research resources available.
 
 ## Datasets
 
